@@ -5,5 +5,6 @@ vim.pack.add({
 
 require("nvim-autopairs").setup()
 require("nvim-highlight-colors").setup({
-    render = "foreground"
+    render = "virtual",
+    virtual_symbol = "●"
 })
