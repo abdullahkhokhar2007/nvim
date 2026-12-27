@@ -6,5 +6,5 @@ vim.pack.add({
 
 vim.cmd.colorscheme "catppuccin-nvim"
 require("lualine").setup({
-    options = { theme = "catppuccin" }
+    options = { theme = "catppuccin-nvim" }
 })

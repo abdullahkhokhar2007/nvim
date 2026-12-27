@@ -28,7 +28,7 @@ require("nvim-ts-autotag").setup({
   },
 })
 
-langs = {
+local langs = {
   "lua",
   "c",
   "cpp",
