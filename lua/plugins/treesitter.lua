@@ -27,19 +27,20 @@ require("nvim-ts-autotag").setup({
 	enable_close_on_slash = true
   },
 })
-
-require("nvim-treesitter").setup()
-require("nvim-treesitter").install({
+langs = {
   "lua",
   "c",
   "cpp",
   "html",
   "css",
   "javascript"
-})
+}
+
+require("nvim-treesitter").setup()
+require("nvim-treesitter").install(langs)
 
 vim.api.nvim_create_autocmd('FileType', {
-  pattern = { '<filetype>' },
+  pattern = langs,
   callback = function()
     vim.treesitter.start()
     vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
